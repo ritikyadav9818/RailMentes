@@ -61,7 +61,7 @@ try { Run "pip install" { & $venvPython -m pip install -e ".[dev]" } } finally {
 # ---- 3. frontend packages --------------------------------------------------
 Step "Installing frontend packages"
 Push-Location (Join-Path $root "frontend")
-try { Run "npm install" { npm install } } finally { Pop-Location }
+try { Run "npm ci" { npm ci } } finally { Pop-Location }
 
 # ---- 4. settings -----------------------------------------------------------
 if (-not (Test-Path (Join-Path $root ".env"))) {

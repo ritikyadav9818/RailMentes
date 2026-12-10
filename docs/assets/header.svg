@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">RailMentes</title><desc id="desc">Intelligent railway traffic control. Simulation, prediction and optimization.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1424"/><stop offset="1" stop-color="#142b40"/></linearGradient><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#78b6d6" stroke-opacity=".09"/></pattern></defs>
+<rect width="1200" height="300" rx="20" fill="url(#bg)"/><rect width="1200" height="300" rx="20" fill="url(#grid)"/><rect x="1" y="1" width="1198" height="298" rx="19" fill="none" stroke="#46617a"/>
+<path d="M45 48h43" stroke="#38bdf8" stroke-width="4" stroke-linecap="round"/><text x="102" y="53" fill="#91c9e6" font-family="Arial,sans-serif" font-size="16" letter-spacing="3">APPLIED AI / TRANSPORT SYSTEMS</text>
+<text x="43" y="135" fill="#f1f7ff" font-family="Arial,sans-serif" font-size="76" font-weight="700" letter-spacing="-3">RailMentes<tspan fill="#38bdf8">.</tspan></text>
+<text x="47" y="181" fill="#d4e6f5" font-family="Arial,sans-serif" font-size="26">Intelligent railway traffic control</text>
+<text x="48" y="219" fill="#8faec6" font-family="Arial,sans-serif" font-size="18">Simulate. Predict. Optimize.</text>
+<text x="48" y="269" fill="#80b9d8" font-family="Arial,sans-serif" font-size="13" letter-spacing="1.5">RESEARCH PROTOTYPE  /  SYNTHETIC DATA</text>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M704 224H824L907 141H1147M704 237H829L913 154H1147" stroke="#4d6d85" stroke-width="2"/><path d="M704 153H824L907 70H1147M704 166H829L913 83H1147" stroke="#4d6d85" stroke-width="2"/><path d="M704 159H826L910 76H1147" stroke="#38bdf8" stroke-width="4"/><path d="M704 230H826L910 147H1147" stroke="#67e8a7" stroke-width="4" stroke-opacity=".85"/><path d="M827 159L910 242H1147" stroke="#7190a7" stroke-width="3" stroke-dasharray="6 9"/></g>
+<g fill="#0c1b2d" stroke="#38bdf8" stroke-width="3"><circle cx="726" cy="159" r="7"/><circle cx="826" cy="159" r="7"/><circle cx="910" cy="76" r="7"/><circle cx="1130" cy="76" r="7"/></g><g fill="#0c1b2d" stroke="#67e8a7" stroke-width="3"><circle cx="726" cy="230" r="7"/><circle cx="910" cy="147" r="7"/><circle cx="1130" cy="147" r="7"/></g><rect x="973" y="65" width="56" height="22" rx="7" fill="#38bdf8"/><rect x="984" y="70" width="19" height="8" rx="2" fill="#0b2034"/><rect x="1008" y="70" width="10" height="8" rx="2" fill="#0b2034"/>
+<text x="1147" y="264" text-anchor="end" fill="#8faec6" font-family="Arial,sans-serif" font-size="13" letter-spacing="1.5">FICTIONAL CORRIDOR / 15 STATIONS</text>
+</svg>
