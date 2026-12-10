@@ -12,7 +12,6 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-Frontend-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![LightGBM](https://img.shields.io/badge/LightGBM-Prediction-438A5E?style=flat-square)](https://lightgbm.readthedocs.io/)
 [![OR-Tools](https://img.shields.io/badge/OR--Tools-CP--SAT-5965A8?style=flat-square)](https://developers.google.com/optimization)
-[![License: MIT](https://img.shields.io/badge/License-MIT-22C55E?style=flat-square)](LICENSE)
 [![CI](https://github.com/ritikyadav9818/RailMentes/actions/workflows/ci.yml/badge.svg)](https://github.com/ritikyadav9818/RailMentes/actions/workflows/ci.yml)
 
 [Overview](#overview) · [Demo](#demo) · [Architecture](#architecture) · [Results](#results) · [Getting started](#getting-started)
