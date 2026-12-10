@@ -242,4 +242,16 @@ The [CI workflow](.github/workflows/ci.yml) runs these checks on Linux. Its firs
 
 ## Author and credits
 
-**Ritik Yadav** — final-year B.Tech project. Built with the open-source tools listed above. No repository-wide license has been declared; no license is assumed or added by this update.
+## Author
+
+**Ritik Yadav**
+
+Developed as a B.Tech final-year project exploring artificial intelligence, explainable machine learning and constraint-based optimization for intelligent railway traffic management.
+
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
+## Acknowledgements
+
+Built using open-source technologies, including LightGBM, SHAP, Google OR-Tools, FastAPI and React.
