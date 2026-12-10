@@ -223,18 +223,44 @@ npm run build       # tsc + vite build
 ## Project structure
 
 ```
-backend/app/
-  models/        network, train types, the fictional corridor, shared Pydantic schemas
-  simulation/    tick engine, block tracker, timetable, disruptions, scenarios
-  ml/            features, data generator, dataset, baselines, LightGBM model, SHAP, live predictor
-  optimizer/     conflict detector, strategies (no control, FCFS, priority), cpsat/, closed loop, KPIs
-  api/           FastAPI app, runner, routes, WebSocket, background KPI jobs
-backend/tests/   pytest
-frontend/src/    React app: api, store, components (map, timedistance, compare, ui), utils, mocks
-scripts/         generate_data, train_model, run_benchmark, compare_strategies, validate_detector, run_sim, dev_setup, run_backend
-data/            generated data (git-ignored) and a committed sample
-models/          trained model (git-ignored)
-docs/            ARCHITECTURE, API, DATA, RESULTS, DEMO, VIVA, LIMITATIONS, PROGRESS, results/, screenshots/
+RailMentes/
+├── backend/
+│   ├── app/
+│   │   ├── models/
+│   │   ├── simulation/
+│   │   ├── ml/
+│   │   ├── optimizer/
+│   │   └── api/
+│   └── tests/
+│
+├── frontend/
+│   └── src/
+│       ├── api/
+│       ├── store/
+│       ├── components/
+│       │   ├── map/
+│       │   ├── timedistance/
+│       │   ├── compare/
+│       │   └── ui/
+│       ├── utils/
+│       └── mocks/
+│
+├── data/
+├── scripts/
+├── docs/
+│   ├── ARCHITECTURE.md
+│   ├── API.md
+│   ├── DATA.md
+│   ├── RESULTS.md
+│   ├── DEMO.md
+│   ├── LIMITATIONS.md
+│   ├── results/
+│   └── screenshots/
+│
+├── .env.example
+├── .gitignore
+├── start_all.bat
+└── README.md
 ```
 
 ## Limitations
