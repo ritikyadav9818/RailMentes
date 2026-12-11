@@ -216,6 +216,12 @@ npm run dev
 
 The [CI workflow](.github/workflows/ci.yml) runs these checks on Linux. The GitHub Actions workflow has successfully validated 318 backend tests, 212 frontend tests, backend and frontend lint, TypeScript compilation and the production build. Reproduce saved benchmarks with `python scripts/run_benchmark.py` (from the root, backend venv active); use `--no-model` for the persistence comparison. See the [evaluation protocol](docs/RESULTS.md) before overwriting generated results.
 
+### Dependency security
+
+The December 2026 dependency maintenance reduced npm audit findings from 16 to 6, with zero reported vulnerabilities in the production dependency tree. All 318 backend tests and 212 frontend tests passed following the update, alongside lint, TypeScript compilation and production build checks.
+
+The Python dependency audit reported no known vulnerabilities in scanned packages; the local editable application package was excluded. Six development dependency findings remain, and major tooling upgrades are deferred pending compatibility testing. Development services are intended for localhost use.
+
 ## Limitations and future work
 
 - Synthetic data, fixed timetable and a simplified tick engine do not capture real railway operations; trains are points, without platform capacity or acceleration/braking constraints.
