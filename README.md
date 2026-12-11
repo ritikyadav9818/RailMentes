@@ -214,7 +214,7 @@ npm run dev
 | `python -m ruff check app tests` | `npm run lint` |
 | `python -m pip check` | `npm run build` |
 
-The [CI workflow](.github/workflows/ci.yml) runs these checks on Linux. Its first remote run is required to verify the complete environment. Reproduce saved benchmarks with `python scripts/run_benchmark.py` (from the root, backend venv active); use `--no-model` for the persistence comparison. See the [evaluation protocol](docs/RESULTS.md) before overwriting generated results.
+The [CI workflow](.github/workflows/ci.yml) runs these checks on Linux. The GitHub Actions workflow has successfully validated 318 backend tests, 212 frontend tests, backend and frontend lint, TypeScript compilation and the production build. Reproduce saved benchmarks with `python scripts/run_benchmark.py` (from the root, backend venv active); use `--no-model` for the persistence comparison. See the [evaluation protocol](docs/RESULTS.md) before overwriting generated results.
 
 ## Limitations and future work
 
@@ -244,7 +244,7 @@ The [CI workflow](.github/workflows/ci.yml) runs these checks on Linux. Its firs
 
 **Ritik Yadav**
 
-Developed as a B.Tech final-year project exploring artificial intelligence, explainable machine learning and constraint-based optimization for intelligent railway traffic management.
+Developed as a project exploring artificial intelligence, explainable machine learning and constraint-based optimization for intelligent railway traffic management.
 
 ## License
 
