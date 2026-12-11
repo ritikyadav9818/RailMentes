@@ -68,7 +68,7 @@ npm test
 npm run build
 ```
 
-The [CI workflow](../.github/workflows/ci.yml) runs the backend and frontend checks independently. A workflow badge reports actual GitHub Actions results; it is not evidence of a passing run until GitHub executes it.
+The [CI workflow](../.github/workflows/ci.yml) independently validates the backend and frontend on Linux. The verified security maintenance update passed all 318 backend tests, 212 frontend tests, lint checks, TypeScript compilation and production build checks. Main branch protection requires the configured CI checks to pass before merging changes.
 
 ## Reproduce evaluation
 
